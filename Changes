@@ -1,6 +1,8 @@
 Revision history for MIDI-Drummer-Tiny
 
 {{$NEXT}}
+
+0.7103 2026-12-18 18:33:47
     - Fix comments in the eg/metal.pl program.
     - Add the `instruments()` method.
 
