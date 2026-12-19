@@ -2,6 +2,7 @@ Revision history for MIDI-Drummer-Tiny
 
 {{$NEXT}}
     - Fix comments in the eg/metal.pl program.
+    - Add the `instruments()` method.
 
 0.7102 2026-09-24 11:34:11
     - Only specify the instrument names **once** in the Grooves module.
